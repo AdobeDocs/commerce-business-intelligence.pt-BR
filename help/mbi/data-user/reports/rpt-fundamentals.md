@@ -154,7 +154,7 @@ Precisa incluir um relatório em uma apresentação ou documento? Qualquer relat
 1. Clique no ícone de engrenagem no canto superior direito de qualquer relatório.
 1. Na lista suspensa, selecione `Enlarge`.
 1. Quando o relatório for ampliado, clique em **[!UICONTROL Download]** no canto superior direito do relatório.
-1. Selecione o formato de imagem preferencial na lista suspensa. O download começa imediatamente.
+1. Select exibe o formato de imagem preferido na lista suspensa. O download começa imediatamente.
 
 Consulte abaixo:
 
